@@ -1,0 +1,22 @@
+[project]
+name = "millie-tools"
+version = "0.1.0"
+description = "BIM Automation Tools using MCP for Revit"
+dependencies = [
+    "mcp",
+    "fastapi", 
+    "uvicorn",
+    "langchain",
+    "langchain-openai",
+    "langchain-anthropic",
+    "openai",
+    "anthropic",
+    "streamlit"
+]
+
+[project.scripts]
+millie-tools-launch-server = "mcp_server.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

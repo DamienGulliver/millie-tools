@@ -1,0 +1,30 @@
+# bundle.yaml - PyRevit Extension Configuration
+layout:
+  - MillieTools:
+      - "BIM Chat":
+          - ChatInterface
+
+meta:
+  Title: "MILLIE TOOLS"
+  Description: "Natural language BIM automation for Revit"
+  Author: "Millie Tools"
+  AuthorUrl: ""
+  Url: ""
+  Version: "1.0.0"
+  
+# Tab configuration
+MillieTools:
+  title: "MILLIE TOOLS"
+  tooltip: "Natural language BIM automation"
+
+# Panel configuration  
+"BIM Chat":
+  title: "BIM Chat"
+  tooltip: "Launch natural language interface"
+
+# Button configuration
+ChatInterface:
+  title: "Launch Chat"
+  tooltip: "Start natural language BIM automation chat interface"
+  author: "Millie Tools"
+  help_url: ""
